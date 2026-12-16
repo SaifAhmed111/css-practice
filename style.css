@@ -1,0 +1,32 @@
+/* h1{
+    color: green;
+} */
+
+#heading1{
+    color: blue;
+}
+#heading2{
+    color: aqua;
+}
+.myclass{
+    color: crimson;
+}
+
+p{
+    color: purple;
+}
+
+button{
+    color: brown;
+    background-color: aqua;
+}
+
+body{
+    /* background-color: black; */
+    /* background-color: rgb(255, 0, 0); */
+    /* background-color: rgb(255, 255, 0); */
+    /* background-color: rgb(235, 52, 134); */
+    /* background-color: #ff0000; */
+    /* background-color: #00ff00; */
+    background-color: #ffff00;
+}

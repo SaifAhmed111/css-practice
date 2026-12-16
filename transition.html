@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transitions</title>
+    <style>
+        div{
+            background-color: aqua;
+            width: 200px;
+            height: 200px;
+            border: 2px solid black;
+            position: absolute;
+            left: 100px;
+            top: 100px;
+            /* transition-property: all; */
+            /* transition-duration: 2s; */
+            /* transition-timing-function: steps(3); */
+            /* transition-timing-function: ease-in; */
+            /* transition-delay: 1s; */
+            /* transition: all 2s ease-in 1s; */
+            /* transform: rotate(45deg); */
+            /* transform: scale(0.5); */
+            /* transform: scale(1, 2); */
+            /* transform: scale(2, 1); */
+            transition: all 1s ease-in;
+        }
+        
+        div:hover{
+            background-color: red;
+            color: white;
+            font-size: 20px;
+            /* transform: scaleX(2); */
+            /* transform: scale(2, 2); */
+            /* transform: rotate(360deg); */
+            /* transform: translateX(200px); */
+            /* transform: translateY(200px); */
+            /* transform: translate(200px, 200px); */
+            /* transform: skew(30deg); */
+            /* transform: skewX(30deg); */
+            /* transform: skewY(30deg); */
+            /* transform: skew(90deg, 90deg); */
+        }
+
+        div:active{
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <div>Box</div>
+</body>
+</html>
