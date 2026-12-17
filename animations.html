@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            height: 300px;
+            width: 300px;
+            border: 2px solid black;
+            background-color: blueviolet;
+            color: white;
+            /* animation-name: colors;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 0s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate; */
+            /* animation: colors 2s ease-in-out 0s infinite alternate; */
+            position: absolute;
+            /* left: 1235px; */
+        }
+
+        @keyframes colors {
+            0% {
+                left: 0px;
+                background-color: blueviolet;
+            }
+
+            50% {
+                background-color: bisque;
+                color: red;
+            }
+
+            100% {
+                right: 0px;
+                background-color: aqua;
+                color: black;
+            }
+        }
+        /* @keyframes colors {
+            from {
+                left: 0px;
+                background-color: blueviolet;
+            }
+
+            to {
+                right: 0px;
+                background-color: aqua;
+                color: black;
+            }
+        } */
+
+        /* @keyframes colors {
+            from{background-color: blueviolet;}
+            to{background-color: aqua;}
+        } */
+    </style>
+</head>
+
+<body>
+    <div class="box">This is a box</div>
+</body>
+
+</html>
